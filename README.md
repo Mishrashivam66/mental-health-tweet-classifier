@@ -50,6 +50,20 @@ The web interface is built using **Flask + HTML/CSS/JS**, featuring:
 - Upload **CSV file** (multiple tweets)
 - Download predictions as CSV  
 
+### CSV Input Format
+
+For batch prediction, upload a CSV with one tweet per row. Use a `tweet` column
+when possible, or a `text` column when exporting from another review tool.
+
+```csv
+tweet
+"I feel overwhelmed and need help."
+"Talking to a counselor made today easier."
+```
+
+Reviewed TweetClaw/OpenClaw exports can be mapped into the same format by
+keeping only approved post text in the `tweet` or `text` column before upload.
+
 ---
 
 ## Project Structure
@@ -131,4 +145,3 @@ AI • NLP • Data Science • ML Engineer
 Feel free to fork the repo, open issues, and submit PRs.
 
 If you like this project, give it a ⭐ on GitHub!
-
